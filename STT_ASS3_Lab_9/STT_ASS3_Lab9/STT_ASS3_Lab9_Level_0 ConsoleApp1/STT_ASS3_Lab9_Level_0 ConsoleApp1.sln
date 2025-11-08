@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "STT_ASS3_Lab9_Level_0 ConsoleApp1", "STT_ASS3_Lab9_Level_0 ConsoleApp1.csproj", "{36F9B2D3-96E9-43D0-BA4A-5FFABEF6A43C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{36F9B2D3-96E9-43D0-BA4A-5FFABEF6A43C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36F9B2D3-96E9-43D0-BA4A-5FFABEF6A43C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36F9B2D3-96E9-43D0-BA4A-5FFABEF6A43C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36F9B2D3-96E9-43D0-BA4A-5FFABEF6A43C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ADD46ECF-C670-4BDA-A833-619DFF3A7837}
+	EndGlobalSection
+EndGlobal

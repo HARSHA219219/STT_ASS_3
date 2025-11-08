@@ -1,0 +1,14 @@
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\bin\Debug\net9.0\Lab_10_Cons&Destru.exe
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\bin\Debug\net9.0\Lab_10_Cons&Destru.deps.json
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\bin\Debug\net9.0\Lab_10_Cons&Destru.runtimeconfig.json
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\bin\Debug\net9.0\Lab_10_Cons&Destru.dll
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\bin\Debug\net9.0\Lab_10_Cons&Destru.pdb
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\obj\Debug\net9.0\Lab_10_Cons&Destru.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\obj\Debug\net9.0\Lab_10_Cons&Destru.AssemblyInfoInputs.cache
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\obj\Debug\net9.0\Lab_10_Cons&Destru.AssemblyInfo.cs
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\obj\Debug\net9.0\Lab_10_Cons&Destru.csproj.CoreCompileInputs.cache
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\obj\Debug\net9.0\Lab_10_Cons&Destru.dll
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\obj\Debug\net9.0\refint\Lab_10_Cons&Destru.dll
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\obj\Debug\net9.0\Lab_10_Cons&Destru.pdb
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\obj\Debug\net9.0\Lab_10_Cons&Destru.genruntimeconfig.cache
+C:\Users\Hp\source\repos\Lab_10_Cons&Destru\obj\Debug\net9.0\ref\Lab_10_Cons&Destru.dll

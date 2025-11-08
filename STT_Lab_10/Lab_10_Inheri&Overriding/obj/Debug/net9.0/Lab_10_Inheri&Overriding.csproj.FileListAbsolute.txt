@@ -1,0 +1,14 @@
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\bin\Debug\net9.0\Lab_10_Inheri&Overriding.exe
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\bin\Debug\net9.0\Lab_10_Inheri&Overriding.deps.json
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\bin\Debug\net9.0\Lab_10_Inheri&Overriding.runtimeconfig.json
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\bin\Debug\net9.0\Lab_10_Inheri&Overriding.dll
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\bin\Debug\net9.0\Lab_10_Inheri&Overriding.pdb
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\obj\Debug\net9.0\Lab_10_Inheri&Overriding.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\obj\Debug\net9.0\Lab_10_Inheri&Overriding.AssemblyInfoInputs.cache
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\obj\Debug\net9.0\Lab_10_Inheri&Overriding.AssemblyInfo.cs
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\obj\Debug\net9.0\Lab_10_Inheri&Overriding.csproj.CoreCompileInputs.cache
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\obj\Debug\net9.0\Lab_10_Inheri&Overriding.dll
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\obj\Debug\net9.0\refint\Lab_10_Inheri&Overriding.dll
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\obj\Debug\net9.0\Lab_10_Inheri&Overriding.pdb
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\obj\Debug\net9.0\Lab_10_Inheri&Overriding.genruntimeconfig.cache
+C:\Users\Hp\source\repos\Lab_10_Inheri&Overriding\obj\Debug\net9.0\ref\Lab_10_Inheri&Overriding.dll
